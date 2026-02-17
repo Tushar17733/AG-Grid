@@ -7,13 +7,13 @@ import { map } from 'rxjs';
 })
 export class ProductService {
 
-  private api= "https://dummyjson.com/users"
+  private api = "https://dummyjson.com/users"
 
-  constructor(private http:HttpClient) { }
+  constructor(private http: HttpClient) { }
 
-  getUsers(){
+  getUsers() {
     return this.http.get<any>(this.api).pipe(
-      map(res=>res.users)
+      map(res => res.users)
     );
   }
 }

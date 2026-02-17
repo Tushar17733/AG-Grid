@@ -5,9 +5,13 @@ import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { AgGridModule } from 'ag-grid-angular';
 import { HttpClientModule } from '@angular/common/http';
+import { AgComponent } from './ag/ag.component';
+import { ButtonRendererComponent } from './button-renderer/button-renderer.component';
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    AgComponent,
+    ButtonRendererComponent
   ],
   imports: [
     BrowserModule,

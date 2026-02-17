@@ -28,14 +28,13 @@ export class AppComponent implements OnInit {
 
     { field: 'email', sortable: true, filter: true },
     { field: 'gender', sortable: true, filter: true },
-    { field: 'age', sortable: true, filter: 'agNumberColumnFilter' },
-    { field: 'height', sortable: true, filter: 'agNumberColumnFilter' },
+    { field: 'age', sortable: true, filter: 'agNumberColumnFilter',valueFormatter:p=>p.value + " years" },
+    { field: 'height', sortable: true, filter: 'agNumberColumnFilter' ,valueFormatter:p=>p.value+'cm'},
     { field: 'weight', sortable: true, filter: 'agNumberColumnFilter' }
   ];
 
   defaultColDef: ColDef = {
     sortable: true,
-    filter: true,
     resizable: true,
   };
 
